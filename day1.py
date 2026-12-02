@@ -8,7 +8,7 @@ def count_ids(path):
 def product_of_three_most_common_ids(count):
   return math.prod(sorted(count, key=lambda n: count[n])[-3:])
 
-def product_of_three_least_common_ids(h):
+def product_of_three_least_common_ids(count):
   return math.prod(sorted(count, key=lambda n: count[n])[:3])
 
 test = count_ids('inputs/day1_test1.txt')
